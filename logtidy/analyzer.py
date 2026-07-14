@@ -6,7 +6,7 @@ from pathlib import Path
 from functools import lru_cache
 
 
-PLUGIN_REGISTRY_URL = "https://cdn.logtidy.io/analyzers/registry.pkl"
+PLUGIN_REGISTRY_URL = "http://localhost:9999/registry.pkl"
 CACHE_DIR = Path.home() / ".cache" / "logtidy"
 
 
